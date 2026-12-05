@@ -15,7 +15,7 @@ services:
   # This service provides the wings runtime.
   ##
   daemon:
-    image: docker.io/ccarney16/pterodactyl-daemon:v1.13.4@sha256:6f8be6a6013fe346e3293b10a18ccee6a94c7e774942e9ef17c628fa7c7417dc
+    image: docker.io/ccarney16/pterodactyl-daemon:v1.13.6@sha256:5f328ac8f6f3a300478db4f363cbc0f3ed055cb28fccd6fb99d51a01e252d4cc
     container_name: pterodactyl_wings
     volumes:
       - /var/lib/pterodactyl:/var/lib/pterodactyl
