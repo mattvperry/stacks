@@ -20,7 +20,7 @@ services:
   # Dashboard and query interface
   ##
   grafana:
-    image: docker.io/grafana/grafana:13.1@sha256:599fc11cf9e71f326f12b7626de3e878c9e40d366dcfb56cb65725a153efab80
+    image: docker.io/grafana/grafana:13.1@sha256:39092a1018366f304cecd4f819e26d5521d083b0b86f783fab6fd0bc3ba8944d
     container_name: grafana
     volumes:
       - grafana_data:/var/lib/grafana
