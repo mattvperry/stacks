@@ -2,7 +2,7 @@ name: unifi
 
 services:
   orb-docker:
-    image: orbforge/orb:1.7.1@sha256:742f908d5eee98c0d5b4aea5379120c3dcbe67c4ddee91ef3fad085a4123f8e4
+    image: orbforge/orb:1.7.2@sha256:a8536427f6e008f07e8e91cb274dbbdda50ac08855fca8b8708c63a96cc38156
     container_name: orb-sensor
     volumes:
       - orb_data:/root/.config/orb
