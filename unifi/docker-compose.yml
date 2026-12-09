@@ -10,7 +10,7 @@ services:
     restart: unless-stopped
 
   unifi-os:
-    image: ghcr.io/lemker/unifi-os-server:v1.8.0@sha256:c0136d42d238b9574d93676aada3f61971ffb6bcbe2a3050627a9fa7ced7c878
+    image: ghcr.io/lemker/unifi-os-server:v2.0.0@sha256:1c0c348bc71238a338c19c096723fdf8f1368fa28eb4aebadca6077551ff229d
     container_name: unifi-os
     cgroup: host
     cap_add:
