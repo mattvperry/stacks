@@ -6,6 +6,7 @@ services:
     container_name: pocketid
     volumes:
       - pocketid_data:/app/data
+      - pocketid_cache:/app/cache
     environment:
       - APP_URL=https://auth.mattvperry.com
       - ENCRYPTION_KEY=${ENCRYPTION_KEY}
@@ -37,3 +38,4 @@ services:
 
 volumes:
   pocketid_data:
+  pocketid_cache:
