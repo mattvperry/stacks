@@ -28,8 +28,6 @@ services:
       - unifi_os_log:/var/log
       - unifi_os_data:/data
       - unifi_os_srv:/srv
-      - unifi_os_home:/var/lib/unifi
-      - unifi_os_monogo:/var/lib/mongodb
       - unifi_os_rabbit:/etc/rabbitmq/ssl
     environment:
       - UOS_SYSTEM_IP=192.168.1.100
@@ -57,7 +55,5 @@ volumes:
   unifi_os_log:
   unifi_os_data:
   unifi_os_srv:
-  unifi_os_home:
-  unifi_os_monogo:
   unifi_os_rabbit:
   orb_data:
