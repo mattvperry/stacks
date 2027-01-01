@@ -2,7 +2,7 @@ name: pterodactyl
 
 services:
   cron:
-    image: ccarney16/pterodactyl-panel:v1.15.3@sha256:c83df58c3346659a80a7135ff583a1865b5a94887480b30af417a165ef096fbc
+    image: ccarney16/pterodactyl-panel:v2.0.0@sha256:97163fcc24bf6610255ffd86a35006ad07ffc7cff82cdebb054f5901a4dbaf4d
     container_name: pterodactyl_cron
     volumes:
       - panel:/data
@@ -51,7 +51,7 @@ services:
   # This is the container that provides the main web interface.
   ##
   panel:
-    image: ccarney16/pterodactyl-panel:v1.15.3@sha256:c83df58c3346659a80a7135ff583a1865b5a94887480b30af417a165ef096fbc
+    image: ccarney16/pterodactyl-panel:v2.0.0@sha256:97163fcc24bf6610255ffd86a35006ad07ffc7cff82cdebb054f5901a4dbaf4d
     container_name: pterodactyl_panel
     depends_on:
       mariadb:
@@ -90,7 +90,7 @@ services:
   # -- Panel Worker --
   ##
   worker:
-    image: ccarney16/pterodactyl-panel:v1.15.3@sha256:c83df58c3346659a80a7135ff583a1865b5a94887480b30af417a165ef096fbc
+    image: ccarney16/pterodactyl-panel:v2.0.0@sha256:97163fcc24bf6610255ffd86a35006ad07ffc7cff82cdebb054f5901a4dbaf4d
     container_name: pterodactyl_worker
     volumes:
       - panel:/data
